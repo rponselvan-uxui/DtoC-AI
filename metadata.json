@@ -1,0 +1,5 @@
+{
+  "name": "Design to Code AI",
+  "description": "An AI-powered tool that generates React and Tailwind CSS code from an uploaded design image. Simply upload your UI mockup, provide instructions, and get functional code in seconds.",
+  "requestFramePermissions": []
+}
